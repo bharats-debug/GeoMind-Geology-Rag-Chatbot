@@ -399,9 +399,9 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## 👤 Author
 
-**Bharat**  
-Earth Sciences (3rd Year) · IIT Roorkee  
-GitHub: [@your-username](https://github.com/your-username)
+**Bharat Singh**  
+3rd Year · IIT Roorkee  
+GitHub: [@bharats-debug](https://github.com/bharats-debug)
 
 ---
 
