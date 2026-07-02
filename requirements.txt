@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain
+langchain-core
+langchain-text-splitters
+langchain-groq
+langchain-community
+langchain-huggingface
+langchain-chroma
+chromadb
+sentence-transformers
+faiss-cpu
+pymupdf
+docx2txt
+gdown
