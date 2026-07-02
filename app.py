@@ -52,8 +52,8 @@ MAX_UPLOAD_MB = 20
 # page that breaks plain requests.get() downloads for files over ~100MB.
 # Replace YOUR_DRIVE_FILE_ID_HERE with the real file ID before deploying —
 # it's the long string in the file's share link: drive.google.com/file/d/<ID>/view
-CHROMA_FILE_ID = "1b51G_1KGLYdxMd-AO8ZYLi6BmI6Fo9Bd"
-ZIP_FILE_NAME  = "chroma_db.zip"
+CHROMA_FILE_ID = "1D308y5Y0-2wFTRZ8R6PxDymkLiOwQhmP"
+ZIP_FILE_NAME  = "chroma_db_fixed.zip"
 
 KNOWN_BOOKS = {
     "Earth materials introduction to mineralo...": "Mineralogy & Petrology",
